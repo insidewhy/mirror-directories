@@ -35,7 +35,7 @@
   "dependencies": {
     "cousin-harris": "^3.0.0",
     "fs-extra": "^9.0.0",
-    "glob": "^7.1.4",
+    "glob": "^14.0.0",
     "micromatch": "^4.0.5"
   },
   "devDependencies": {
